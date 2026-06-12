@@ -25,3 +25,4 @@ print(exibeTipoDado, type(altura))
 
 print(exibeStatusEstudante, estudante)
 print(exibeTipoDado, type(estudante))
+print(teste)
